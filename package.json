@@ -1,0 +1,13 @@
+{
+  "name": "failover-fetch",
+  "version": "0.1.0",
+  "description": "fetch with a fallback base URL: detects silently stalled connections by idle time, switches and remembers",
+  "type": "module",
+  "exports": "./src/index.js",
+  "files": ["src"],
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=20" },
+  "license": "MIT"
+}
